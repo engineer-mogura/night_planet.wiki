@@ -1,0 +1,1 @@
+### githubのgitgistで、vscodeの設定ファイルを管理。
