@@ -40,4 +40,5 @@ Welcome to the library_develop-spring wiki!
 * 掲載店新着情報SNS配信
 * 掲載店新着情報SNS配信
 * アクセスランキング
+* 有料化のメリットのLPページ作成etc...(キャスト登録数制限解除、画像登録数制限解除？)
 
