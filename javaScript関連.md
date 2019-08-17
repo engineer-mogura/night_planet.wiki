@@ -7,3 +7,5 @@
 * [CSSだけでサイズがばらばらの画像を隙間なく配置したい](https://www.at-create.co.jp/staff-blog/css/71.html)
 ### JS、JQueryのパフォーマンス改善
 * [javaScript・jQueryの改修・高速化のためのメモ](https://qiita.com/redamoon/items/1c38ee93834588e3c4ff)
+### iPhoneで撮影した画像をアップロードすると回転してしまう時の解決方法
+* [iPhoneで撮影した画像をアップロードすると回転してしまう時の解決方法](https://blog.yuhiisk.com/archive/2018/05/27/iphone-rotate-image-bug.html)
