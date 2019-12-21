@@ -1,6 +1,9 @@
 ## 参考にしたサイト一覧
 ### ヘッダーメニューのスクロールサンプル
 * [jQuery：スクロールしたらヘッダーやナビゲーションを固定・変化させる動きを実装するサンプルコード 5](https://www.nxworld.net/tips/stikcy-or-change-header-and-navigation-when-scrolling-using-jquery.html)
+### Swiperのサンプル
+* [サンプル付き！簡単にスライドを作れるライブラリSwiper.js超解説（基礎編）]
+(https://garigaricode.com/swiper/)
 ### スライダーサンプル
 * [サムネイルをクリックすると大きな画像で表示する jQueryプラグイン Boxerを試してみた](http://web-pixy.com/jquery-plugin-boxer/)
 ### 画像サイズがバラバラでも隙間なく配置するサンプル
